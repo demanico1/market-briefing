@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+addEventListener('DOMContentLoaded',function(){
+  var b=document.body,W=b.offsetWidth||1920,cs=getComputedStyle(b);
+  var w=document.createElement('div');
+  w.style.cssText='width:'+W+'px;box-sizing:border-box;padding:'+cs.padding+';transform-origin:0 0';
+  while(b.firstChild)w.appendChild(b.firstChild);
+  b.appendChild(w);
+  b.style.width='auto';b.style.height='auto';b.style.padding='0';b.style.overflow='hidden';
+  function f(){var s=Math.min(1,document.documentElement.clientWidth/W);
+    w.style.transform='scale('+s+')';
+    b.style.height=(w.scrollHeight*s)+'px';}
+  addEventListener('resize',f);f();
+});
+</script><meta charset="utf-8"><title>2026-12-03 미국장 브리핑</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f1115;color:#e8eaed;font-family:-apple-system,"Malgun Gothic","Segoe UI",sans-serif;width:1280px;padding:28px 34px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.hd h1{font-size:30px}.hd .s{color:#9aa0a6;font-size:16px}
+.row{display:flex;gap:14px;margin-bottom:14px}
+.card{background:#1a1d24;border-radius:12px;padding:16px 20px;flex:1}
+.idx .n{color:#9aa0a6;font-size:15px}.idx .v{font-size:30px;font-weight:700;margin:4px 0}.up{color:#22c55e}.dn{color:#ef4444}
+.idx .c{font-size:20px;font-weight:700}
+.macro{background:#1a1d24;border-radius:12px;padding:12px 20px;margin-bottom:14px;font-size:16px;color:#9aa0a6;display:flex;gap:26px;flex-wrap:wrap}
+.macro b{color:#e8eaed}
+.one{background:#1a1d24;border-left:5px solid #ef4444;border-radius:12px;padding:16px 20px;font-size:22px;font-weight:700;line-height:1.45;margin-bottom:14px}
+h2{font-size:17px;color:#9aa0a6;margin-bottom:10px}
+ul{padding-left:20px}li{font-size:16px;line-height:1.55;margin-bottom:6px}
+.bar{display:flex;height:26px;border-radius:6px;overflow:hidden;margin:8px 0 6px;font-size:13px;font-weight:700}
+.bar div{display:flex;align-items:center;justify-content:center;color:#0f1115}
+.lg{font-size:14px;color:#9aa0a6}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.b{background:#252a33;border-radius:8px;padding:6px 10px;font-size:15px}
+.ft{color:#9aa0a6;font-size:13px;margin-top:4px}
+</style></head><body>
+<div class="hd"><h1>2026-12-03 (목) 미국장 브리핑 <span class="s">· 12/2(수) 세션</span></h1><div class="s">수집 채널 8/16</div></div>
+<div class="row">
+<div class="card idx"><div class="n">S&amp;P 500</div><div class="v">7,401.26</div><div class="c dn">▼ -0.04%</div></div>
+<div class="card idx"><div class="n">나스닥 종합</div><div class="v">24,689.01</div><div class="c dn">▼ -0.45%</div></div>
+<div class="card idx"><div class="n">다우</div><div class="v">51,257.32</div><div class="c up">▲ +0.63%</div></div>
+<div class="card idx"><div class="n">필라델피아 반도체</div><div class="v">9,626.80</div><div class="c dn">▼ -2.59%</div></div>
+</div>
+<div class="macro"><span>미 10년물 <b>약 5.08%</b> (+2bp)</span><span>달러인덱스 <b>104.84</b> (+0.12%)</span><span>WTI <b>$86.99</b> <span class="up">+0.67%</span></span><span>VIX <b>18.38</b> <span class="dn">-4.57%</span></span><span>달러-엔 <b>161엔대</b> (7월 말 이후 최고)</span></div>
+<div class="one">황 CEO "칩 中 우회 반출" 인정에 반도체 -2.6% — 돈은 헬스케어·금융으로, 다우만 7일 연속 상승</div>
+<div class="row">
+<div class="card" style="flex:1.6"><h2>핵심 포인트</h2><ul>
+<li>엔비디아 -3.00% (장중 -4.6%) — 법무장관 "수사 대상 아님" 발언에 낙폭 축소</li>
+<li>헬스케어 +1.68% · 유틸리티 +1.43% vs 통신 -1.47% · 기술 -0.93% — 순환매</li>
+<li>ADP 11월 +7.6만 명(예상 8만) · 12월 FOMC 인상 확률 100%, 50bp 11.1%</li>
+<li>시간외: 세일즈포스 -10.5% · 스노우플레이크 +7.9% · 넷스코프 +11.9%</li>
+<li>오늘 밤 황 CEO 상원 은행위 공개 청문회 → 12/4 트럼프 동행 여부 갈림</li>
+</ul></div>
+<div class="card"><h2>채널 톤 (8채널)</h2>
+<div class="bar"><div style="width:37.5%;background:#22c55e">강세 3</div><div style="width:50%;background:#9aa0a6">중립 4</div><div style="width:12.5%;background:#ef4444">신중 1</div></div>
+<div class="lg">강세: 미주은·IBD·Stock Moe<br>중립: 인포맥스·Yahoo·Bloomberg·Meet Kevin<br>신중: Ricky</div>
+</div></div>
+<div class="card"><h2>종목 (12/2 종가)</h2><div class="badges">
+<span class="b">엔비디아 <span class="dn">-3.00%</span></span><span class="b">인텔 <span class="dn">-3.26%</span></span><span class="b">암홀딩스 <span class="dn">-3.15%</span></span><span class="b">샌디스크 <span class="dn">-4.05%</span></span><span class="b">웨스턴디지털 <span class="dn">-4.16%</span></span><span class="b">TSMC <span class="dn">-2.04%</span></span><span class="b">알파벳 <span class="dn">-2.78%</span></span><span class="b">마벨 <span class="up">+0.16%</span></span><span class="b">써모피셔 <span class="up">+3.77%</span></span><span class="b">암젠 <span class="up">+3.38%</span></span><span class="b">로켓 <span class="up">+3.38%</span></span><span class="b">세레브라스 <span class="up">+4.73%</span></span><span class="b">세일즈포스 시간외 <span class="dn">-10.5%</span></span><span class="b">스노우플레이크 시간외 <span class="up">+7.9%</span></span>
+</div></div>
+<div class="ft">수집: Tier 1 5/8 (연합인포맥스·미주은·IBD·Yahoo·Bloomberg) · Tier 2 3/8 (Meet Kevin·Ricky·Stock Moe) · 원문: 2026-12-03_미국장_브리핑.md</div>
+</body></html>
