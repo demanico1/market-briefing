@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+addEventListener('DOMContentLoaded',function(){
+  var b=document.body,W=b.offsetWidth||1920,cs=getComputedStyle(b);
+  var w=document.createElement('div');
+  w.style.cssText='width:'+W+'px;box-sizing:border-box;padding:'+cs.padding+';transform-origin:0 0';
+  while(b.firstChild)w.appendChild(b.firstChild);
+  b.appendChild(w);
+  b.style.width='auto';b.style.height='auto';b.style.padding='0';b.style.overflow='hidden';
+  function f(){var s=Math.min(1,document.documentElement.clientWidth/W);
+    w.style.transform='scale('+s+')';
+    b.style.height=(w.scrollHeight*s)+'px';}
+  addEventListener('resize',f);f();
+});
+</script><meta charset="utf-8"><title>2026-12-05 미국장 브리핑</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f1115;color:#e8eaed;font-family:-apple-system,"Malgun Gothic","Segoe UI",sans-serif;padding:28px 34px;width:1280px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.hd h1{font-size:30px;font-weight:800}.hd h1 span{color:#9aa0a6;font-weight:600;font-size:20px;margin-left:10px}
+.hd .ch{color:#9aa0a6;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:12px}
+.card{background:#1a1d24;border-radius:12px;padding:16px 20px}
+.card .n{color:#9aa0a6;font-size:15px}.card .v{font-size:30px;font-weight:800;margin-top:4px}
+.card .c{font-size:20px;font-weight:700;margin-top:2px}
+.dn{color:#ef4444}.up{color:#22c55e}
+.strip{background:#1a1d24;border-radius:12px;padding:12px 20px;display:flex;gap:30px;font-size:16px;margin-bottom:14px;flex-wrap:wrap}
+.strip b{font-weight:700}.strip span{color:#9aa0a6;margin-right:6px}
+.one{font-size:23px;font-weight:700;line-height:1.45;background:#1a1d24;border-left:5px solid #ef4444;border-radius:8px;padding:14px 18px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:14px}
+.box{background:#1a1d24;border-radius:12px;padding:16px 20px}
+.box h2{font-size:17px;color:#9aa0a6;margin-bottom:10px;font-weight:700}
+ul{list-style:none}li{font-size:16px;line-height:1.5;margin-bottom:8px;padding-left:16px;position:relative}
+li:before{content:"•";position:absolute;left:0;color:#9aa0a6}
+.bar{display:flex;height:26px;border-radius:6px;overflow:hidden;margin:6px 0 6px}
+.bar div{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#0f1115}
+.leg{font-size:14px;color:#9aa0a6}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.bd{background:#0f1115;border-radius:8px;padding:6px 10px;font-size:14px;font-weight:700}
+.ft{color:#9aa0a6;font-size:13px;margin-top:14px;line-height:1.5}
+</style></head><body>
+<div class="hd"><h1>2026-12-05 미국장 브리핑<span>12/4(금) 세션</span></h1><div class="ch">수집 채널 11/16</div></div>
+<div class="cards">
+<div class="card"><div class="n">S&amp;P500</div><div class="v">7,297.07</div><div class="c dn">-1.47%</div></div>
+<div class="card"><div class="n">나스닥 종합</div><div class="v">24,186.78</div><div class="c dn">-2.37%</div></div>
+<div class="card"><div class="n">다우</div><div class="v">50,760.79</div><div class="c dn">-0.77%</div></div>
+</div>
+<div class="strip"><div><span>필라델피아 반도체</span><b class="dn">9,362.48 -6.40%</b></div><div><span>VIX</span><b>21.67 <span class="dn" style="color:#ef4444">+17.39%</span></b></div><div><span>미 10년물</span><b>약 5.02%</b></div><div><span>달러인덱스</span><b>104.94</b></div><div><span>WTI 1월물</span><b>약 $83.05</b></div><div><span>비트코인</span><b>약 $48,070</b></div></div>
+<div class="one">오픈AI 매출 정체 + 엔비디아 10-Q 연기 — AI주가 한꺼번에 무너졌다. 11월 고용 -6천 명으로 금리 부담은 줄었지만 낙폭을 막지 못했다.</div>
+<div class="grid">
+<div class="box"><h2>핵심 포인트</h2><ul>
+<li><b>엔비디아 -7.81%</b> — 10-Q 연기 공시, 재무보고 내부통제 "중대한 취약점" 인정</li>
+<li><b>오픈AI 연환산 매출 500억 달러</b>에서 정체(WSJ) — 오라클 -9.44%, 코어위브 -12.23%</li>
+<li><b>11월 고용 -6천 명</b>(예상 +9만), 실업률 4.0% — 12월 50bp 인상 확률 5.1%로 하락</li>
+<li><b>비트코인 5만 달러 붕괴</b> — 2024년 8월 이후 최저, 실현 손실 역대 최대 40억 달러</li>
+<li>다음 주: <b>FOMC(12/8~9)</b> 25bp 인상 94.9% 반영 · 브로드컴 실적(12/9)</li>
+</ul></div>
+<div class="box"><h2>채널 톤 합의도 (11채널)</h2>
+<div class="bar"><div style="width:45%;background:#ef4444">약세 5</div><div style="width:55%;background:#9aa0a6">중립 6</div></div>
+<div class="leg">강세 0 · "AI 거품은 터지는 게 아니라 꺼지는 중"이 다수 의견</div>
+<h2 style="margin-top:14px">종목</h2>
+<div class="badges">
+<span class="bd dn">NVDA -7.81%</span><span class="bd dn">AVGO -7.82%</span><span class="bd dn">AMD -8.02%</span><span class="bd dn">ORCL -9.44%</span><span class="bd dn">ARM -10.15%</span><span class="bd dn">CRWV -12.23%</span><span class="bd dn">MU -4.47%</span><span class="bd dn">MSFT -3.66%</span><span class="bd dn">COIN -6.22%</span><span class="bd up">S +19.98%</span><span class="bd up">ANT +4.10%</span><span class="bd up">SNOW +3.38%</span>
+</div></div>
+</div>
+<div class="ft">수집: 연합인포맥스 · 미주은 · 소수몽키 · IBD · Yahoo Finance · Bloomberg Technology / Meet Kevin · Chart Guys · Ricky Gutierrez · Stock Moe · Financial Education — 원문: 2026-12-05_미국장_브리핑.md<br>지수·VIX: 연합인포맥스·연합뉴스 마감 기사 · 금리·달러·유가·비트코인·종목: 야후 시세(장후 기준, 근사치 표기)</div>
+</body></html>
