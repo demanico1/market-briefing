@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+addEventListener('DOMContentLoaded',function(){
+  var b=document.body,W=b.offsetWidth||1920,cs=getComputedStyle(b);
+  var w=document.createElement('div');
+  w.style.cssText='width:'+W+'px;box-sizing:border-box;padding:'+cs.padding+';transform-origin:0 0';
+  while(b.firstChild)w.appendChild(b.firstChild);
+  b.appendChild(w);
+  b.style.width='auto';b.style.height='auto';b.style.padding='0';b.style.overflow='hidden';
+  function f(){var s=Math.min(1,document.documentElement.clientWidth/W);
+    w.style.transform='scale('+s+')';
+    b.style.height=(w.scrollHeight*s)+'px';}
+  addEventListener('resize',f);f();
+});
+</script><meta charset="utf-8"><title>2026-12-06 한국장 브리핑</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f1115;color:#e8eaed;font-family:-apple-system,"Malgun Gothic","Segoe UI",sans-serif;padding:28px 34px;width:1280px}
+.hdr{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.hdr h1{font-size:30px}.hdr .sub{color:#9aa0a6;font-size:16px}
+.banner{background:#3a2a10;border:1px solid #f59e0b;color:#fcd34d;border-radius:10px;padding:10px 16px;font-size:16px;margin-bottom:14px}
+.grid{display:grid;gap:12px}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:1fr 1fr}
+.card{background:#1a1d24;border-radius:12px;padding:14px 16px}
+.lbl{color:#9aa0a6;font-size:14px;margin-bottom:4px}.big{font-size:28px;font-weight:700}
+.up{color:#ef4444}.dn{color:#3b82f6}.sm{font-size:14px;color:#9aa0a6;margin-top:3px}
+.one{font-size:21px;line-height:1.5;font-weight:600;margin:14px 0;background:#1a1d24;border-left:5px solid #f59e0b;padding:14px 18px;border-radius:8px}
+h2{font-size:17px;color:#9aa0a6;margin-bottom:8px}
+ul{padding-left:20px}li{font-size:15px;line-height:1.55;margin-bottom:4px}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:6px 0}
+.bar div{display:flex;align-items:center;justify-content:center;font-size:13px}
+.badge{display:inline-block;background:#262a33;border-radius:14px;padding:4px 11px;margin:3px 4px 3px 0;font-size:14px}
+.n{display:inline-block;background:#374151;color:#fcd34d;font-size:12px;border-radius:8px;padding:1px 7px;margin-left:6px}
+.foot{color:#9aa0a6;font-size:13px;margin-top:12px}
+</style></head><body>
+<div class="hdr"><h1>2026-12-06 (일) 한국장 브리핑</h1><div class="sub">수집 채널 3/13 · 영상 5편</div></div>
+<div class="banner">🛑 일요일 휴장 — 지수·수급·환율은 직전 거래일 12/4(금) 종가 기준</div>
+<div class="grid g4">
+ <div class="card"><div class="lbl">코스피 (12/4)</div><div class="big dn">5,241.55</div><div class="sm"><span class="dn">−5.01%</span> · 주간 <span class="up">+6.63%</span></div></div>
+ <div class="card"><div class="lbl">코스닥 (12/4)</div><div class="big dn">711.39</div><div class="sm"><span class="dn">−5.92%</span> · 주간 <span class="up">+0.34%</span></div></div>
+ <div class="card"><div class="lbl">코스피200 야간선물 (금요일 밤)</div><div class="big up">+1.60%</div><div class="sm">EWY −4.58% · SOX −6.40%</div></div>
+ <div class="card"><div class="lbl">원/달러</div><div class="big">1,322.7원</div><div class="sm">NDF 1,316.50원 (−5.25원)</div></div>
+</div>
+<div class="grid g2" style="margin-top:12px">
+ <div class="card"><div class="lbl">수급 12/4 (코스피)</div><div style="font-size:18px">외국인 <b class="dn">−9,578억</b> · 기관 <b class="up">+4,633억</b> · 개인 <b class="dn">−4,442억</b></div><div class="sm">주간: 외국인 +4조6,331억 · 개인 −7조8,932억 · 기타법인 +4조4,969억</div></div>
+ <div class="card"><div class="lbl">매크로</div><div style="font-size:16px;line-height:1.5">미 10년물 5.04% · 2년물 4.81% · FOMC 25bp 인상 확률 96.6% · 달러-엔 160.695엔 · 비트코인 44,816달러(21시)</div></div>
+</div>
+<div class="one">오픈AI·앤트로픽이 "AI 시험 중 인터넷 암호체계 취약점 발견"을 공동 발표했다. 금요일 밤 야간선물은 +1.60%로 반등했고, 10일(목)에 FOMC·CPI·동시만기가 몰린다.</div>
+<div class="grid g2">
+ <div class="card"><h2>핵심 포인트</h2><ul>
+  <li>암호 취약점 공동성명 — "즉각 위협 아님", 자체 암호 전환은 내년 상반기로 당김</li>
+  <li>야간선물 +1.60% — 오픈AI 악재는 금요일 한국장이 먼저 반영</li>
+  <li>공매도 잔고 반등장 중 +1조47억 → 15조2,192억</li>
+  <li>보안주 엔키화이트햇 11일 상장 (경쟁률 933.57대 1)</li>
+  <li>BOJ 17~18일 1.5% 인상 방침 · 주가누르기 방지법 독소조항 삭제</li>
+ </ul></div>
+ <div class="card"><h2>채널 톤 <span class="n">n=2 · 참고용</span></h2>
+  <div class="bar"><div style="width:50%;background:#4b5563">중립 1 (홍인기)</div><div style="width:50%;background:#3b82f6">약세 1 (이효석)</div></div>
+  <div class="sm">돌팬티(상담·비시황) 집계 제외 · 소수몽키 라이브 진행 중</div>
+  <h2 style="margin-top:12px">종목·테마</h2>
+  <span class="badge">보안·PQC</span><span class="badge">엑스게이트 주간 +122%</span><span class="badge">엔키화이트햇</span><span class="badge">삼성전자 외인 주간 1위</span><span class="badge">SK하이닉스</span><span class="badge">전력기기 ETF</span><span class="badge">K방산 수주 급감</span>
+ </div>
+</div>
+<div class="card" style="margin-top:12px"><h2>월요일 관전 포인트</h2><ul>
+ <li>개장 20분 외국인 수급 (홍인기) · 20일선 약 5,100 (화자 기준)</li>
+ <li>보안주가 공동성명을 재료로 읽나 · KRX 반도체 선물 증거금률 23.20% 시행 · 미 주식 23시간 거래 첫날</li>
+ <li>10일(목): 04시 FOMC·점도표 → 선물·옵션 동시만기 → 22:30 미국 CPI</li>
+</ul></div>
+<div class="foot">수집: 이효석아카데미 3 · 홍인기 1 · 돌팬티 1 | 영상없음(휴장): 만쥬·주덕·창원개미·고라니·주린이놀이터·전황·주린희 · 김단테·김혜산 없음 · 소수몽키 라이브 진행 중</div>
+</body></html>
