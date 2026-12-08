@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+addEventListener('DOMContentLoaded',function(){
+  var b=document.body,W=b.offsetWidth||1920,cs=getComputedStyle(b);
+  var w=document.createElement('div');
+  w.style.cssText='width:'+W+'px;box-sizing:border-box;padding:'+cs.padding+';transform-origin:0 0';
+  while(b.firstChild)w.appendChild(b.firstChild);
+  b.appendChild(w);
+  b.style.width='auto';b.style.height='auto';b.style.padding='0';b.style.overflow='hidden';
+  function f(){var s=Math.min(1,document.documentElement.clientWidth/W);
+    w.style.transform='scale('+s+')';
+    b.style.height=(w.scrollHeight*s)+'px';}
+  addEventListener('resize',f);f();
+});
+</script><meta charset="utf-8"><title>2026-12-08 한국장 브리핑</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f1115;color:#e8eaed;font-family:-apple-system,"Malgun Gothic","Segoe UI",sans-serif;padding:28px 34px;width:1280px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}
+.hd h1{font-size:28px}.hd .s{color:#9aa0a6;font-size:15px}
+.row{display:flex;gap:14px;margin-bottom:14px}
+.card{background:#1a1d24;border-radius:12px;padding:14px 18px;flex:1}
+.lbl{color:#9aa0a6;font-size:13px;margin-bottom:4px}
+.big{font-size:30px;font-weight:700}.up{color:#ef4444}.dn{color:#3b82f6}
+.sub{font-size:14px;color:#9aa0a6;margin-top:3px}
+.one{font-size:21px;font-weight:700;line-height:1.45;background:#1a1d24;border-left:5px solid #ef4444;border-radius:10px;padding:14px 18px;margin-bottom:14px}
+ul{padding-left:18px}li{font-size:15px;line-height:1.55;margin-bottom:4px}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:8px 0 6px}
+.bar div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+.badges{display:flex;flex-wrap:wrap;gap:7px}
+.b{background:#262a33;border-radius:7px;padding:5px 9px;font-size:13px}
+.b em{font-style:normal;font-weight:700}
+.ft{color:#9aa0a6;font-size:12.5px;margin-top:4px}
+h3{font-size:15px;margin-bottom:8px;color:#e8eaed}
+</style></head><body>
+<div class="hd"><h1>2026-12-08 (화) 한국장 브리핑</h1><div class="s">수집 채널 6/13 · 21:00 정규 실행</div></div>
+<div class="row">
+ <div class="card"><div class="lbl">KOSPI</div><div class="big up">5,328.41</div><div class="sub"><span class="up">▲104.47 (+2.00%)</span> · 시가 −2.11% → 고점 마감</div></div>
+ <div class="card"><div class="lbl">KOSDAQ</div><div class="big up">729.53</div><div class="sub"><span class="up">▲22.26 (+3.15%)</span> · 장중 저 690.22</div></div>
+ <div class="card"><div class="lbl">수급 (코스피)</div><div style="font-size:16px;line-height:1.6">외국인 <b class="dn">−1조65억</b> · 기관 <b class="up">+3,083억</b><br>개인 <b class="dn">−2,175억</b> · 기타법인 <b class="up">+9,142억</b></div></div>
+ <div class="card"><div class="lbl">매크로</div><div style="font-size:15px;line-height:1.6">원/달러 1,320.2원 (+5.8원)<br>국고 3년 3.682% (−2.2bp) · 10년 3.843% (−3.5bp)</div></div>
+</div>
+<div class="one">미 반도체 급락에 −2.11% 출발 → 지주사·이차전지·철강 순환매와 하이닉스 자사주(기타법인)로 +2.00% 고점 마감. 외국인은 1조 매도, 테마는 보안 → 로봇·AI 에이전트</div>
+<div class="row">
+ <div class="card" style="flex:1.5"><h3>핵심 포인트</h3><ul>
+  <li>간밤 필라델피아 반도체 −3.96%, 번스타인 메모리 정점론(삼전 목표가 44만→23만, 하이닉스 270만→160만)</li>
+  <li>삼성전자 +0.81%, SK하이닉스 +2.92% — 3거래일 만에 상승. 미국 야간거래 엔비디아 반등</li>
+  <li>지주사(주가 누르기 방지법·자대위), LG엔솔 +7.95%, 현대제철 +12.26% 순환매</li>
+  <li>외국인 3거래일 연속 순매도, 유가증권 거래대금 14.2조 '바닥'</li>
+  <li>장 마감 후 JP모건 내년 코스피 전망 12,500 → 7,200 하향</li>
+ </ul></div>
+ <div class="card"><h3>채널 합의도 (4채널)</h3>
+  <div class="bar"><div style="width:100%;background:#4b5563">중립 4</div></div>
+  <div class="ft">강세 0 · 중립 4 (모두 경계 쪽) · 약세 0<br>원칙형(김혜산)·카탈로그(주린희) 제외</div>
+  <h3 style="margin-top:12px">내일 관전 포인트</h3><ul>
+  <li>외국인 4거래일째 매도 여부</li><li>로봇 테마 이틀째 지속성</li><li>엔비디아 야간 반등 → 정규장 연결</li><li>목 FOMC·CPI·브로드컴 / 금 엔비디아 10-Q</li></ul></div>
+</div>
+<div class="card" style="margin-bottom:12px"><h3>종목 배지</h3><div class="badges">
+ <span class="b">빅웨이브로보틱스 <em class="up">+29.95%</em></span><span class="b">코난테크놀로지 <em class="up">+29.96%</em></span><span class="b">카페24 <em class="up">+29.77%</em></span><span class="b">솔트룩스 <em class="up">+27.47%</em></span><span class="b">에이엘로봇 <em class="up">+22.02%</em></span>
+ <span class="b">에스피소프트 <em class="up">+29.95%</em></span><span class="b">이글루 <em class="up">+29.96%</em></span><span class="b">인스피언 <em class="up">+29.95%</em></span><span class="b">지니언스 <em class="dn">−6.65%</em></span>
+ <span class="b">LG에너지솔루션 <em class="up">+7.95%</em></span><span class="b">에코프로비엠 <em class="up">+11.83%</em></span><span class="b">현대제철 <em class="up">+12.26%</em></span><span class="b">DL <em class="up">+9.68%</em></span><span class="b">서연 <em class="up">+17.87%</em></span>
+ <span class="b">SK하이닉스 <em class="up">+2.92%</em></span><span class="b">삼성전자 <em class="up">+0.81%</em></span><span class="b">코오롱티슈진 <em class="dn">−29.94%</em></span>
+</div></div>
+<div class="ft">수집: 주덕 · 만쥬 · 소수몽키 · 김단테 · 김혜산 · 주린희 (6/13) — 영상없음: 이효석·창원개미·돌팬티·홍인기·고라니·주린이놀이터 / 전황 라이브 진행 중 · 출처: 연합뉴스·한국경제·야후</div>
+</body></html>
