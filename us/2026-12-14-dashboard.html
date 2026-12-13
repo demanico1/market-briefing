@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+addEventListener('DOMContentLoaded',function(){
+  var b=document.body,W=b.offsetWidth||1920,cs=getComputedStyle(b);
+  var w=document.createElement('div');
+  w.style.cssText='width:'+W+'px;box-sizing:border-box;padding:'+cs.padding+';transform-origin:0 0';
+  while(b.firstChild)w.appendChild(b.firstChild);
+  b.appendChild(w);
+  b.style.width='auto';b.style.height='auto';b.style.padding='0';b.style.overflow='hidden';
+  function f(){var s=Math.min(1,document.documentElement.clientWidth/W);
+    w.style.transform='scale('+s+')';
+    b.style.height=(w.scrollHeight*s)+'px';}
+  addEventListener('resize',f);f();
+});
+</script><meta charset="utf-8"><title>2026-12-14 미국장 브리핑</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f1115;color:#e8eaed;font-family:-apple-system,"Malgun Gothic","Segoe UI",sans-serif;padding:28px 36px;width:1280px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.hd h1{font-size:30px;font-weight:800}.hd h1 span{color:#9aa0a6;font-weight:600;font-size:22px;margin-left:10px}
+.hd .n{color:#9aa0a6;font-size:17px}
+.banner{background:#2a2410;border:1px solid #6b5a1e;color:#f5d97a;border-radius:10px;padding:10px 16px;font-size:17px;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:12px}
+.card{background:#1a1d24;border-radius:12px;padding:14px 18px}
+.card .l{color:#9aa0a6;font-size:15px}.card .v{font-size:30px;font-weight:800;margin-top:2px}
+.up{color:#22c55e}.dn{color:#ef4444}
+.card .c{font-size:20px;font-weight:700;margin-left:8px}
+.strip{background:#1a1d24;border-radius:10px;padding:10px 18px;font-size:17px;margin-bottom:14px;display:flex;gap:30px}
+.strip b{color:#9aa0a6;font-weight:600;margin-right:6px}
+.one{font-size:23px;font-weight:700;line-height:1.45;background:#1a1d24;border-left:5px solid #f5a524;border-radius:10px;padding:14px 18px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}
+.box{background:#1a1d24;border-radius:12px;padding:14px 18px}
+.box h2{font-size:18px;color:#9aa0a6;margin-bottom:8px}
+ol{padding-left:22px}li{font-size:17px;line-height:1.5;margin-bottom:5px}
+.bar{display:flex;height:30px;border-radius:7px;overflow:hidden;margin:6px 0 4px;font-size:15px;font-weight:700}
+.bar div{display:flex;align-items:center;justify-content:center}
+.leg{color:#9aa0a6;font-size:14px;margin-bottom:12px}
+.badges{display:flex;flex-wrap:wrap;gap:7px}
+.bd{background:#252a33;border-radius:16px;padding:5px 12px;font-size:15px}
+.ft{color:#9aa0a6;font-size:14px;margin-top:12px}
+</style></head><body>
+<div class="hd"><h1>2026-12-14 (월) 미국장 브리핑<span>오늘 밤 개장 체크리스트</span></h1><div class="n">수집 채널 6/16 · 영상 12편</div></div>
+<div class="banner">주말 휴장 뒤 재개장일 — 지수는 12/11(금) 종가 기준 · 오늘 밤 23:30(한국시간) 정규장 개장 · 오라클 실적은 장 마감 후</div>
+<div class="cards">
+<div class="card"><div class="l">S&amp;P500 · 12/11 종가</div><div class="v">7,066.17<span class="c up">+0.28%</span></div></div>
+<div class="card"><div class="l">나스닥 종합 · 12/11 종가</div><div class="v">23,587.96<span class="c up">+1.09%</span></div></div>
+<div class="card"><div class="l">다우 · 12/11 종가</div><div class="v">48,993.88<span class="c dn">-0.31%</span></div></div>
+</div>
+<div class="strip"><span><b>미 10년물</b>4.895% (주간 -11.8bp)</span><span><b>달러인덱스</b>105.50 (7주 연속↑)</span><span><b>WTI</b><span class="dn">77.20달러 -5.75%</span></span><span><b>VIX</b>23.25 <span class="dn">-11.36%</span></span></div>
+<div class="one">금요일 유가 -5.75%의 전제(중동 완화)가 주말에 흔들렸다 — 이란 "호르무즈 유조선 3척 기뢰 화재" 발표. 오늘 밤은 유가 되돌림·G20 개막·오라클 실적이 첫 시험대.</div>
+<div class="grid">
+<div class="box"><h2>오늘 밤 볼 것</h2><ol>
+<li><b>유가 출발</b> — 기뢰 발표 + 트럼프·이스라엘 새 총리 회담(이란 공격 재개 검토)</li>
+<li><b>G20 개막</b> — 시진핑 도착, 15일 만찬. 미국은 여행경보·멕시코 301조 카드</li>
+<li><b>오라클 실적</b> — 연초 대비 -50.1%. AI 부채·데이터센터 첫 시험</li>
+<li><b>은행주·금리곡선</b> — 10년-2년 13.4bp, 은행 ETF 고점 대비 -20% 약세장</li>
+<li><b>반도체 2일째</b> — 금요일 +4.24% 뒤, '낸드 현물가 20% 급락' 보도와 충돌</li>
+</ol></div>
+<div class="box"><h2>채널 톤 (미국 시황 5채널 · n=5 · 참고용)</h2>
+<div class="bar"><div class="up" style="width:40%;background:#14532d">강세 2</div><div style="width:20%;background:#3a3f4a">중립 1</div><div class="dn" style="width:40%;background:#5b1a1a">약세 2</div></div>
+<div class="leg">강세 ZipTrader·Stock Moe / 중립 Ricky / 약세 Chart Guys·Ross</div>
+<h2>종목</h2><div class="badges">
+<span class="bd">마이크론 <span class="up">+6.62%</span> ★</span><span class="bd">엔비디아 <span class="up">+1.56%</span> ★</span><span class="bd">오라클 <span class="up">+0.43%</span></span><span class="bd">TSMC <span class="up">+2.07%</span></span><span class="bd">AMD <span class="up">+3.15%</span></span><span class="bd">블룸에너지 <span class="dn">-2.42%</span></span><span class="bd">스페이스X <span class="up">+3.98%</span></span><span class="bd">아메리칸항공 <span class="up">+9.31%</span></span><span class="bd">네비우스 <span class="dn">-6.58%</span></span><span class="bd">은행 ETF <span class="dn">-1.18%</span></span>
+</div></div>
+</div>
+<div class="ft">수집: Tier1 2/8(연합인포맥스·ZipTrader) · Tier2 4/8 · 등락률은 12/11(금) 기준 · ★ 복수 채널 언급 · 원문: 2026-12-14_미국장_브리핑.md</div>
+</body></html>
