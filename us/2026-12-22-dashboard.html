@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+addEventListener('DOMContentLoaded',function(){
+  var b=document.body,W=b.offsetWidth||1920,cs=getComputedStyle(b);
+  var w=document.createElement('div');
+  w.style.cssText='width:'+W+'px;box-sizing:border-box;padding:'+cs.padding+';transform-origin:0 0';
+  while(b.firstChild)w.appendChild(b.firstChild);
+  b.appendChild(w);
+  b.style.width='auto';b.style.height='auto';b.style.padding='0';b.style.overflow='hidden';
+  function f(){var s=Math.min(1,document.documentElement.clientWidth/W);
+    w.style.transform='scale('+s+')';
+    b.style.height=(w.scrollHeight*s)+'px';}
+  addEventListener('resize',f);f();
+});
+</script><meta charset="utf-8"><title>2026-12-22 미국장 브리핑 요약</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f1115;color:#e8eaed;font-family:-apple-system,"Malgun Gothic","Segoe UI",sans-serif;padding:28px 36px;width:1280px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.hd h1{font-size:30px}.hd .sub{color:#9aa0a6;font-size:17px}
+.idx{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:14px}
+.card{background:#1a1d24;border-radius:12px;padding:16px 20px}
+.idx .name{color:#9aa0a6;font-size:17px}.idx .val{font-size:34px;font-weight:700;margin-top:4px}
+.idx .chg{font-size:22px;font-weight:700;margin-top:2px}
+.up{color:#22c55e}.dn{color:#ef4444}
+.macro{display:flex;gap:28px;font-size:17px;padding:12px 20px;margin-bottom:14px}
+.macro b{color:#e8eaed}.macro span{color:#9aa0a6}
+.line{font-size:23px;font-weight:700;line-height:1.45;padding:18px 22px;margin-bottom:14px;border-left:5px solid #22c55e}
+.grid2{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-bottom:14px}
+h2{font-size:18px;color:#9aa0a6;margin-bottom:10px}
+ul{padding-left:20px}li{font-size:17px;line-height:1.55;margin-bottom:6px}
+.bar{display:flex;height:30px;border-radius:6px;overflow:hidden;font-size:14px;font-weight:700;margin:6px 0 8px}
+.bar div{display:flex;align-items:center;justify-content:center}
+.leg{color:#9aa0a6;font-size:14px;line-height:1.5}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.bd{background:#232733;border-radius:8px;padding:8px 10px;font-size:15px;display:flex;justify-content:space-between}
+.ft{color:#9aa0a6;font-size:14px}
+</style></head><body>
+<div class="hd"><h1>2026-12-22(화) 미국장 브리핑</h1><div class="sub">12/21(월) 세션 · 수집 채널 8/16</div></div>
+<div class="idx">
+ <div class="card"><div class="name">S&amp;P500</div><div class="val">7,349.16</div><div class="chg up">▲ +0.66%</div></div>
+ <div class="card"><div class="name">나스닥 종합</div><div class="val">25,017.28</div><div class="chg up">▲ +0.52%</div></div>
+ <div class="card"><div class="name">다우</div><div class="val">49,799.83</div><div class="chg up">▲ +0.45%</div></div>
+</div>
+<div class="card macro">
+ <div><span>미 10년물</span> <b>5.02%</b> <span>+4bp</span></div>
+ <div><span>달러인덱스</span> <b>106.17</b> <span>약 −0.3%</span></div>
+ <div><span>WTI 2월물</span> <b>약 81.8달러</b> <span>(정산가 아님)</span></div>
+ <div><span>VIX</span> <b>17.00</b> <span>−0.39p</span></div>
+ <div><span>반도체지수</span> <b class="dn">−0.67%</b></div>
+</div>
+<div class="card line">빅테크가 끌고 반도체는 쉬었다 — 3대 지수 4일 연속 상승, 하원은 AI칩 수출통제법 331대 0 통과, 편입 첫날 앤트로픽 −4.2%</div>
+<div class="grid2">
+ <div class="card"><h2>핵심 포인트</h2><ul>
+  <li><b>AI주 차별화</b> — 알파벳 +2.7%·아마존 +2.0%·MS +1.5% 상승, 코어위브 −1.2%·아이렌 −4.9%</li>
+  <li><b>수출통제법</b> 하원 통과 → 트럼프 서명만 남음. 장비주 AMAT −3.2%·LRCX −3.1%·ASML −1.8%</li>
+  <li><b>앤트로픽</b> 나스닥100 편입 첫날 장중 −11.9%까지 → 종가 −4.2% (락업·재료 소멸)</li>
+  <li><b>금리</b> 산타 랠리 기대에 10년물 5%대 재진입 · 23일 11월 PCE가 다음 관문</li>
+  <li>장 막판 "미군, 이라크서 이란 측 공습" 보도(악시오스 기자) — 유가 반응 주시</li>
+ </ul></div>
+ <div class="card"><h2>채널 합의도 (8개 채널 톤)</h2>
+  <div class="bar"><div style="width:25%;background:#22c55e">강세 2</div><div style="width:50%;background:#4b5563">중립 4</div><div style="width:25%;background:#ef4444">약세 2</div></div>
+  <div class="leg">강세: 소수몽키·IBD / 중립: 연합인포맥스·블룸버그·Ricky·Ross / 약세 우위: Yahoo·Chart Guys</div>
+  <div class="badges">
+   <div class="bd"><span>앤트로픽</span><span class="dn">−4.24%</span></div>
+   <div class="bd"><span>엔비디아</span><span class="up">+0.16%</span></div>
+   <div class="bd"><span>코어위브</span><span class="dn">−1.17%</span></div>
+   <div class="bd"><span>마이크론</span><span class="dn">−0.79%</span></div>
+   <div class="bd"><span>팔로알토</span><span class="up">+1.19%</span></div>
+   <div class="bd"><span>알파벳</span><span class="up">+2.72%</span></div>
+   <div class="bd"><span>쇼피파이</span><span class="up">+4.79%</span></div>
+   <div class="bd"><span>클라우드플레어</span><span class="up">+6.18%</span></div>
+   <div class="bd"><span>AMD</span><span class="dn">−1.54%</span></div>
+  </div>
+ </div>
+</div>
+<div class="ft">수집: Tier1 5/8 · Tier2 3/8 · 자막 19편 · 출처 연합인포맥스·미 재무부·야후 · 원문 2026-12-22_미국장_브리핑.md</div>
+</body></html>
